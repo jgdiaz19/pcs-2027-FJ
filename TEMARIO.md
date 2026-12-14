@@ -1,14 +1,14 @@
 # Temario · Principios de Construcción de Software
 
 Periodo febrero – julio 2027. El curso tiene 15 semanas, numeradas de 0 a 14, organizadas en cuatro unidades y el proyecto integrador.
-Cada tema enlaza las diapositivas de su semana cuando ya están publicadas. Este archivo se genera de forma automática desde el temario del curso.
+Cada tema enlaza las diapositivas de su semana cuando ya están publicadas: se abren en el navegador (flechas para avanzar, F para pantalla completa) y también se pueden descargar en PDF. Este archivo se genera de forma automática desde el temario del curso.
 
 ## Avance por semana
 
 | Semana | Unidad | Tema | Práctica o entregable | Diapositivas |
 | --- | --- | --- | --- | --- |
-| 0 | U1 | 1.1 Control de versiones y colaboración con Git y GitHub | P0 | [encuadre](semana-00/encuadre.pdf) · [semana-00](semana-00/semana-00.pdf) |
-| 1 | U1 | 1.2 Concepto, actividades y flujo de trabajo de la construcción | P1 | [semana-01](semana-01/semana-01.pdf) |
+| 0 | U1 | 1.1 Control de versiones y colaboración con Git y GitHub | P0 | [encuadre](https://jgdiaz19.github.io/pcs-curso/semana-00/encuadre.html) ([PDF](https://jgdiaz19.github.io/pcs-curso/semana-00/encuadre.pdf)) · [semana-00](https://jgdiaz19.github.io/pcs-curso/semana-00/semana-00.html) ([PDF](https://jgdiaz19.github.io/pcs-curso/semana-00/semana-00.pdf)) |
+| 1 | U1 | 1.2 Concepto, actividades y flujo de trabajo de la construcción | P1 | [semana-01](https://jgdiaz19.github.io/pcs-curso/semana-01/semana-01.html) ([PDF](https://jgdiaz19.github.io/pcs-curso/semana-01/semana-01.pdf)) |
 | 2 | U1 | 1.3 Minimizar la complejidad, anticipar el cambio y estándares | P2 | pendiente |
 | 3 | U1 | 1.4 Construcción para la verificación: pruebas de unidad y TDD | P3 | pendiente |
 | 4 | U2 | 2.1 Diseño en bloques: módulos, cohesión, acoplamiento y SOLID | P4 | pendiente |

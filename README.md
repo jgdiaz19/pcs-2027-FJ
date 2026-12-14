@@ -7,7 +7,7 @@ Este repositorio reúne las guías de práctica y el calendario del curso. El cu
 
 ## Temario
 
-El contenido se organiza en cuatro unidades y el proyecto integrador, a lo largo de 15 semanas numeradas de 0 a 14. El [temario completo](TEMARIO.md) muestra cada tema con su semana, su práctica y el enlace a las diapositivas en PDF cuando ya están publicadas.
+El contenido se organiza en cuatro unidades y el proyecto integrador, a lo largo de 15 semanas numeradas de 0 a 14. El [temario completo](TEMARIO.md) muestra cada tema con su semana, su práctica y el enlace a sus diapositivas cuando ya están publicadas.
 
 | Unidad | Semanas | Temas |
 | --- | --- | --- |
@@ -17,7 +17,7 @@ El contenido se organiza en cuatro unidades y el proyecto integrador, a lo largo
 | U4 · Construcción de programas | 10 y 11 | Reutilización · depuración e integración · examen parcial 2 |
 | Proyecto integrador | 12 a 14 | Arranque · construcción iterativa · cierre y exposición |
 
-Las diapositivas de cada semana están en su carpeta `semana-NN/`.
+Las diapositivas se abren en el navegador desde el [índice de presentaciones](https://jgdiaz19.github.io/pcs-curso/) o desde el temario; cada una se puede descargar en PDF.
 
 ## Evaluación y acreditación
 
