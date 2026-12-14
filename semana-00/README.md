@@ -10,6 +10,8 @@ La primera semana del curso asegura que todo el grupo maneje el flujo de trabajo
 
 ## Archivos
 
+- [`encuadre.pdf`](encuadre.pdf) y [`semana-00.pdf`](semana-00.pdf): diapositivas de la semana.
+
 - [`verificar.sh`](verificar.sh): verificador del diagnóstico. Solo lee tu repositorio.
 - [`reto-b.sh`](reto-b.sh): genera el repositorio local del reto de la ruta B.
 

@@ -5,6 +5,31 @@ Mtro. Jorge E. González Díaz · Grupos 401, 402 y 403
 
 Este repositorio reúne las guías de práctica y el calendario del curso. El curso dura 15 semanas, numeradas de 0 a 14: la semana 0 es de [nivelación en Git y GitHub](semana-00/README.md). El contenido, las actividades y las entregas están en **Eminus**.
 
+## Temario
+
+El contenido se organiza en cuatro unidades y el proyecto integrador, a lo largo de 15 semanas numeradas de 0 a 14. El [temario completo](TEMARIO.md) muestra cada tema con su semana, su práctica y el enlace a las diapositivas en PDF cuando ya están publicadas.
+
+| Unidad | Semanas | Temas |
+| --- | --- | --- |
+| U1 · Fundamentos de la construcción | 0 a 3 | Git y GitHub · qué es construir · complejidad y cambio · pruebas y TDD |
+| U2 · Diseño en la construcción | 4 y 5 | Diseño en bloques · diseño detallado · examen parcial 1 |
+| U3 · Calidad en el código | 6 a 9 | Rutinas de calidad · revisión de código · programación defensiva · seguridad |
+| U4 · Construcción de programas | 10 y 11 | Reutilización · depuración e integración · examen parcial 2 |
+| Proyecto integrador | 12 a 14 | Arranque · construcción iterativa · cierre y exposición |
+
+Las diapositivas de cada semana están en su carpeta `semana-NN/`.
+
+## Evaluación y acreditación
+
+| Evidencia | Peso |
+| --- | --- |
+| Actividades (prácticas y lecturas) | 30 % |
+| Exámenes parciales (semanas 5 y 11) | 25 % |
+| Proyecto integrador | 35 % |
+| Exposición | 10 % |
+
+> **Mínimo de 6 en cada evidencia.** Para acreditar en ordinario, cada evidencia debe tener por separado una calificación mínima de 6, además de 80 % de asistencia. Si una sola queda por debajo de 6, se presenta extraordinario aunque el promedio ponderado sea aprobatorio. Ejemplo: 5 en exámenes y 10 en todo lo demás da 8.75 ponderado, y el resultado es extraordinario.
+
 ## Cómo empezar una práctica
 
 1. Abre [pcs-plantilla](https://github.com/jgdiaz19/pcs-plantilla) y pulsa **Use this template → Create a new repository**.
