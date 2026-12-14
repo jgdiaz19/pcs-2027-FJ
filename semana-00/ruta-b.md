@@ -26,7 +26,7 @@ Si llegaste aquí, el diagnóstico mostró que ya dominas el flujo básico. Esta
 Genera el repositorio del reto en una carpeta fuera de tus prácticas:
 
 ```bash
-curl -O https://raw.githubusercontent.com/jgdiaz19/pcs-2027-fj/main/semana-00/reto-b.sh
+curl -O https://raw.githubusercontent.com/jgdiaz19/pcs-2027-FJ/main/semana-00/reto-b.sh
 bash reto-b.sh
 cd reto-b
 node prueba.mjs
