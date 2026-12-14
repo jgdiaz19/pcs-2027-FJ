@@ -3,7 +3,7 @@
 Licenciatura en Ingeniería de Software · Universidad Veracruzana
 Mtro. Jorge E. González Díaz · Grupos 401, 402 y 403
 
-Este repositorio reúne las guías de práctica y el calendario del curso. El contenido, las actividades y las entregas están en **Eminus**.
+Este repositorio reúne las guías de práctica y el calendario del curso. El curso dura 15 semanas, numeradas de 0 a 14: la semana 0 es de [nivelación en Git y GitHub](semana-00/README.md). El contenido, las actividades y las entregas están en **Eminus**.
 
 ## Cómo empezar una práctica
 
@@ -22,4 +22,5 @@ Este repositorio reúne las guías de práctica y el calendario del curso. El co
 
 | Semana | Práctica | Guía |
 | --- | --- | --- |
+| 0 | Diagnóstico de Git y GitHub ([semana 0](semana-00/README.md)) | [practicas/p00.md](practicas/p00.md) |
 | 1 | Entorno de construcción y primer pull request | [practicas/p01.md](practicas/p01.md) |
