@@ -22,4 +22,4 @@ Este repositorio reúne las guías de práctica y el calendario del curso. El co
 
 | Semana | Práctica | Guía |
 | --- | --- | --- |
-| 1 | Entorno de construcción y primer pull request | En Eminus |
+| 1 | Entorno de construcción y primer pull request | [practicas/p01.md](practicas/p01.md) |
