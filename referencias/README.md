@@ -9,7 +9,7 @@ Libros y documentación que se usan en el curso. Aquí está la ficha de cada ob
 | **Título** | *Aprendiendo Git y GitHub: desde cero hasta buenas prácticas y estrategias de trabajo en equipo* |
 | **Autor** | Miguel Ángel Durán |
 | **Edición** | Leanpub, libro electrónico en español (PDF y EPUB) |
-| **Dónde conseguirlo** | [leanpub.com/aprendiendo-git](https://leanpub.com/aprendiendo-git) (en Leanpub el autor fija un precio sugerido y un precio mínimo) |
+| **Dónde conseguirlo** | [leanpub.com/aprendiendo-git](https://leanpub.com/aprendiendo-git) |
 | **Se usa en** | Semana 0, taller de la [ruta A](../semana-00/ruta-a.md); consulta durante todo el curso |
 
 ### Lecturas por bloque de la ruta A
