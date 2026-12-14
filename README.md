@@ -43,6 +43,10 @@ Las diapositivas de cada semana están en su carpeta `semana-NN/`.
 - **Asistida (3 de 12 puntos):** proceso y honestidad (PR, commits, «Uso de IA» y reflexión), propuesto con rúbrica a partir de una copia anónima y revisado por el docente.
 - Cualquier calificación puede revisarse a solicitud.
 
+## Material de referencia
+
+Libros y documentación del curso, con dónde conseguirlos y qué leer en cada actividad: [referencias/](referencias/README.md).
+
 ## Prácticas
 
 | Semana | Práctica | Guía |

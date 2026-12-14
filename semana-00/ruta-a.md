@@ -2,7 +2,7 @@
 
 **Sesiones 2 y 3 · en parejas con computadoras separadas · el docente acompaña en el aula**
 
-El taller recorre en orden lo que pide el diagnóstico. Cada bloque tiene tres partes: una lectura corta del libro de Durán, *Aprendiendo Git*, un ejercicio guiado y un punto de control que debes mostrar a tu pareja antes de avanzar. Las páginas citadas son las del índice del libro.
+El taller recorre en orden lo que pide el diagnóstico. Cada bloque tiene tres partes: una lectura corta del libro de Durán, *Aprendiendo Git*, un ejercicio guiado y un punto de control que debes mostrar a tu pareja antes de avanzar. Las páginas citadas son las del índice del libro. Dónde conseguirlo y la tabla de lecturas por bloque: [material de referencia](../referencias/README.md).
 
 Puedes usar asistentes de IA para **explicar** un mensaje de error o un concepto. No los uses para que escriban los comandos por ti: el diagnóstico de cierre se hace sin ellos.
 
