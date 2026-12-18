@@ -9,8 +9,8 @@ Cada tema enlaza las diapositivas de su semana cuando ya están publicadas: se a
 | --- | --- | --- | --- | --- |
 | 0 | U1 | 1.1 Control de versiones y colaboración con Git y GitHub | P0 | [encuadre](https://jgdiaz19.github.io/pcs-curso/semana-00/encuadre.html) ([PDF](https://jgdiaz19.github.io/pcs-curso/semana-00/encuadre.pdf)) · [semana-00](https://jgdiaz19.github.io/pcs-curso/semana-00/semana-00.html) ([PDF](https://jgdiaz19.github.io/pcs-curso/semana-00/semana-00.pdf)) |
 | 1 | U1 | 1.2 Concepto, actividades y flujo de trabajo de la construcción | P1 | [semana-01](https://jgdiaz19.github.io/pcs-curso/semana-01/semana-01.html) ([PDF](https://jgdiaz19.github.io/pcs-curso/semana-01/semana-01.pdf)) |
-| 2 | U1 | 1.3 Minimizar la complejidad, anticipar el cambio y estándares | P2 | pendiente |
-| 3 | U1 | 1.4 Construcción para la verificación: pruebas de unidad y TDD | P3 | pendiente |
+| 2 | U1 | 1.3 Minimizar la complejidad, anticipar el cambio y estándares | P2 | [semana-02](https://jgdiaz19.github.io/pcs-curso/semana-02/semana-02.html) ([PDF](https://jgdiaz19.github.io/pcs-curso/semana-02/semana-02.pdf)) |
+| 3 | U1 | 1.4 Construcción para la verificación: pruebas de unidad y TDD | P3 | [semana-03](https://jgdiaz19.github.io/pcs-curso/semana-03/semana-03.html) ([PDF](https://jgdiaz19.github.io/pcs-curso/semana-03/semana-03.pdf)) |
 | 4 | U2 | 2.1 Diseño en bloques: módulos, cohesión, acoplamiento y SOLID | P4 | pendiente |
 | 5 | U2 | 2.2 Heurísticas de diseño y diseño detallado | P5 · **Examen parcial 1 (U1–U2)** | pendiente |
 | 6 | U3 | 3.1 Técnicas de codificación y rutinas de alta calidad | P6 | pendiente |
