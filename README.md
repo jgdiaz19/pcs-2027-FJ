@@ -53,3 +53,5 @@ Libros y documentación del curso, con dónde conseguirlos y qué leer en cada a
 | --- | --- | --- |
 | 0 | Diagnóstico de Git y GitHub ([semana 0](semana-00/README.md)) | [practicas/p00.md](practicas/p00.md) |
 | 1 | Entorno de construcción y primer pull request | [practicas/p01.md](practicas/p01.md) |
+| 2 | Reducir la complejidad de un programa heredado y medir el impacto de un cambio ([archivos de inicio](semana-02/README.md)) | [practicas/p02.md](practicas/p02.md) |
+| 3 | Kata TDD en parejas | [practicas/p03.md](practicas/p03.md) |
