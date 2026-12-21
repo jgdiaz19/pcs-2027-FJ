@@ -55,3 +55,5 @@ Libros y documentación del curso, con dónde conseguirlos y qué leer en cada a
 | 1 | Entorno de construcción y primer pull request | [practicas/p01.md](practicas/p01.md) |
 | 2 | Reducir la complejidad de un programa heredado y medir el impacto de un cambio ([archivos de inicio](semana-02/README.md)) | [practicas/p02.md](practicas/p02.md) |
 | 3 | Kata TDD en parejas | [practicas/p03.md](practicas/p03.md) |
+| 4 | De un módulo acoplado a interfaces e inyección de dependencias ([archivos de inicio](semana-04/README.md)) | [practicas/p04.md](practicas/p04.md) |
+| 5 | Construcción de un módulo a partir de un diseño detallado ([diseño](semana-05/diseno.md)) | [practicas/p05.md](practicas/p05.md) |
