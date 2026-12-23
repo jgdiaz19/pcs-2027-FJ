@@ -28,7 +28,7 @@ Las diapositivas se abren en el navegador desde el [índice de presentaciones](h
 | Proyecto integrador | 35 % |
 | Exposición | 10 % |
 
-> **Mínimo de 6 en cada evidencia.** Para acreditar en ordinario, cada evidencia debe tener por separado una calificación mínima de 6, además de 80 % de asistencia. Si una sola queda por debajo de 6, se presenta extraordinario aunque el promedio ponderado sea aprobatorio. Ejemplo: 5 en exámenes y 10 en todo lo demás da 8.75 ponderado, y el resultado es extraordinario.
+> **Mínimo de 6 en cada evidencia.** Con mínimo 6 en actividades y en exámenes parciales, además de 80 % de asistencia, tienes derecho a presentar el proyecto integrador y puedes aprobar sin examen ordinario. Con menos de 6 en cualquier evidencia presentas el examen ordinario, aunque el promedio ponderado sea aprobatorio. Ejemplo: 5 en exámenes y 10 en todo lo demás da 8.75 ponderado, y aun así se presenta el ordinario. Si no apruebas el ordinario, sigue el extraordinario y después el título de suficiencia.
 
 ## Cómo empezar una práctica
 

@@ -12,4 +12,4 @@ Diapositivas de la semana: [semana 5](https://jgdiaz19.github.io/pcs-curso/seman
 
 Lecturas: McConnell, *Code Complete*, capítulos 5 (heurísticas de diseño) y 6 (clases que funcionan).
 
-**Examen parcial 1** (unidades 1 y 2): sesión 3 de esta semana, en Eminus. Los temas están en las diapositivas de la semana.
+**Examen parcial 1** (unidades 1 y 2): sesión 3 de esta semana. Es escrito, en papel y sin dispositivos. Los temas están en las diapositivas de la semana.
