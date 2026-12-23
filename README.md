@@ -49,7 +49,7 @@ Libros y documentación del curso, con dónde conseguirlos y qué leer en cada a
 
 ## Prácticas
 
-Todas trabajan el mismo sistema, la **Biblioteca Universitaria**: [presentación del caso, reglamento y base de datos](biblioteca/README.md).
+Todas trabajan el mismo sistema, la **Biblioteca Universitaria**: [presentación del caso, reglas de negocio, diccionario de datos y esquema](biblioteca/README.md).
 
 | Semana | Práctica | Guía |
 | --- | --- | --- |
