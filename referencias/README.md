@@ -55,6 +55,7 @@ Cada diapositiva del curso indica al pie la obra de la que proviene su contenido
 - GitHub. (2026). *GitHub Copilot documentation*. <https://docs.github.com/es/copilot>
 - GitHub. (2026). *GitHub Docs*. <https://docs.github.com/es>
 - Google. (2019). *Google engineering practices documentation: Code review developer guide*. <https://google.github.io/eng-practices/review/>
+- King, A. (2019, 5 de noviembre). *Parse, don't validate*. <https://lexi-lambda.github.io/blog/2019/11/05/parse-don-t-validate/>
 - Liskov, B. (1988). Data abstraction and hierarchy. *ACM SIGPLAN Notices, 23*(5), 17–34. <https://doi.org/10.1145/62139.62141>
 - Martin, R. C. (2002). *Agile software development: Principles, patterns, and practices*. Prentice Hall.
 - Martin, R. C. (2009). *Clean code: A handbook of agile software craftsmanship*. Prentice Hall.
@@ -67,12 +68,17 @@ Cada diapositiva del curso indica al pie la obra de la que proviene su contenido
 - Microsoft. (2026). *The TypeScript handbook*. <https://www.typescriptlang.org/docs/handbook/>
 - Minsky, Y. (2011, 19 de abril). *Effective ML revisited*. Jane Street Tech Blog. <https://blog.janestreet.com/effective-ml-revisited/>
 - Myers, G. J., Sandler, C. y Badgett, T. (2011). *The art of software testing* (3.ª ed.). Wiley.
+- npm. (2026). *npm Docs*. <https://docs.npmjs.com/>
 - Object Management Group. (2017). *OMG Unified Modeling Language (OMG UML), version 2.5.1*. <https://www.omg.org/spec/UML/2.5.1>
 - OpenJS Foundation. (2026). *ESLint: Rules reference*. <https://eslint.org/docs/latest/rules/>
+- OpenJS Foundation. (2026). *Node.js documentation*. <https://nodejs.org/docs/latest-v24.x/api/>
 - Ousterhout, J. (2021). *A philosophy of software design* (2.ª ed.). Yaknyam Press.
 - OWASP Foundation. (2025). *OWASP Top 10:2025*. <https://owasp.org/Top10/>
+- OWASP Foundation. (2026). *OWASP Cheat Sheet Series*. <https://cheatsheetseries.owasp.org/>
 - Parnas, D. L. (1972). On the criteria to be used in decomposing systems into modules. *Communications of the ACM, 15*(12), 1053–1058. <https://doi.org/10.1145/361598.361623>
 - Perry, N., Srivastava, M., Kumar, D. y Boneh, D. (2023). Do users write more insecure code with AI assistants? En *Proceedings of the 2023 ACM SIGSAC Conference on Computer and Communications Security* (pp. 2785–2799). ACM. <https://doi.org/10.1145/3576915.3623157>
+- Saltzer, J. H. y Schroeder, M. D. (1975). The protection of information in computer systems. *Proceedings of the IEEE, 63*(9), 1278–1308. <https://doi.org/10.1109/PROC.1975.9939>
+- Semgrep. (2026). *Semgrep documentation*. <https://semgrep.dev/docs/>
 - Slaughter, P. (2025). *Conventional Comments*. <https://conventionalcomments.org/>
 - SmartBear. (2026). *Best practices for code review*. <https://smartbear.com/learn/code-review/best-practices-for-peer-code-review/>
 - Spracklen, J., Wijewickrama, R., Sakib, A. H. M. N., Maiti, A., Viswanath, B. y Jadliwala, M. (2025). We have a package for you! A comprehensive analysis of package hallucinations by code generating LLMs. En *34th USENIX Security Symposium*. USENIX Association.
@@ -83,3 +89,4 @@ Cada diapositiva del curso indica al pie la obra de la que proviene su contenido
 - Vitest. (2026). *Vitest: Next generation testing framework* [Documentación]. <https://vitest.dev/>
 - Washizaki, H. (Ed.). (2024). *Guide to the software engineering body of knowledge (SWEBOK Guide), version 4.0*. IEEE Computer Society. <https://www.computer.org/education/bodies-of-knowledge/software-engineering>
 - Williams, L. y Kessler, R. (2002). *Pair programming illuminated*. Addison-Wesley.
+- Zod. (2026). *Zod: TypeScript-first schema validation* [Documentación]. <https://zod.dev/>

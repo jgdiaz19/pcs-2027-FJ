@@ -2,7 +2,7 @@
 
 Todas las prácticas usan el mismo sistema: la biblioteca de una universidad que presta libros, organiza talleres y cobra servicios en su mostrador. Aquí está lo que comparten; las reglas exactas de cada práctica están en su guía. Si una guía y esta página difieren, vale la guía.
 
-No necesitas haber trabajado antes con este caso ni instalar una base de datos para las prácticas 0 a 7.
+No necesitas haber trabajado antes con este caso ni instalar una base de datos para las prácticas 0 a 9.
 
 ## Qué hace el sistema
 
@@ -31,6 +31,8 @@ Lo usan tres tipos de persona: **estudiante**, **docente** y **administrativo**.
 | 5 | [P5](../practicas/p05.md) | Inscribirse en talleres |
 | 6 | [P6](../practicas/p06.md) | Cobrar en el mostrador |
 | 7 | [P7](../practicas/p07.md) | Reembolsar talleres cancelados |
+| 8 | [P8](../practicas/p08.md) | Recibir solicitudes de préstamo desde la terminal de autoservicio |
+| 9 | [P9](../practicas/p09.md) | Consultar el catálogo y los préstamos en el portal |
 
 Cada práctica empieza con sus propios archivos: no depende de que hayas terminado la anterior. El proyecto integrador (semanas 12 a 14) usa **otro tema**, que elige tu equipo.
 
@@ -47,7 +49,7 @@ Una **regla de negocio** es una condición que la biblioteca establece y que el 
 | Multa por día o fracción, en julio y diciembre | $3 | $8 | $4 |
 | Tope por préstamo | $100 | $160 | $120 |
 
-Quien se retrasa por primera vez en el semestre paga la mitad. Las reglas de negocio de los talleres, del mostrador y de los reembolsos están en las guías de las prácticas 5, 6 y 7.
+Quien se retrasa por primera vez en el semestre paga la mitad. Las reglas de negocio de los talleres, del mostrador y de los reembolsos están en las guías de las prácticas 5, 6 y 7; las de las solicitudes y el portal, en las [reglas de la semana 8](../semana-08/reglas.md) y de la [semana 9](../semana-09/reglas.md).
 
 La práctica 2 empieza con el reglamento anterior y lo actualiza a este. La práctica 4 usa una versión simplificada.
 
