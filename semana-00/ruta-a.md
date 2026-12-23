@@ -8,8 +8,11 @@ Puedes usar asistentes de IA para **explicar** un mensaje de error o un concepto
 
 | Sesión | Bloques | Duración aproximada |
 | --- | --- | --- |
-| 2 | 1. Modelo de Git · 2. Commits · 3. Deshacer · 4. Ramas y fusión · 5. Conflictos | 120 min |
-| 3 | 6. Remotos · 7. Fork y pull request · 8. GitHub flow · Diagnóstico de cierre | 120 min |
+| 2 | 1. Modelo de Git · 2. Commits · 3. Deshacer · 4. Ramas y fusión | 90 min |
+| Tarea antes de la sesión 3 | 5. Conflictos, y las lecturas de los bloques 6 y 7 | 45 min |
+| 3 | 6. Remotos · 7. Fork y pull request · 8. GitHub flow · Diagnóstico de cierre | 100 min |
+
+El resto de cada sesión se dedica a la apertura, la puesta en común y el cierre.
 
 ---
 
@@ -104,6 +107,10 @@ git log --oneline --graph --all
 
 **Control:** explica a tu pareja por qué esa fusión no generó un commit de merge.
 
+---
+
+## Tarea antes de la sesión 3
+
 ### Bloque 5 · Conflictos (30 min)
 
 **Lee:** «Resolviendo conflictos» (p. 84).
@@ -140,19 +147,23 @@ git commit --no-edit
 git log --oneline --graph
 ```
 
-Repite el ejercicio con tu pareja cambiando otra línea, y esta vez resuelvan el conflicto desde VS Code con los botones *Accept Current*, *Accept Incoming* o *Accept Both*.
+Repite el ejercicio con un cambio en otra línea y resuelve el conflicto desde VS Code con los botones *Accept Current*, *Accept Incoming* o *Accept Both*.
 
-**Control:** `git log --graph` muestra el commit de merge con dos padres y el archivo no tiene marcas.
+**Control:** `git log --graph` muestra el commit de merge con dos padres y el archivo no tiene marcas. Muéstraselo a tu pareja al inicio de la sesión 3; si te quedó una duda, plantéala en ese momento.
+
+### Lecturas de los bloques 6 y 7 (15 min)
+
+Lee las páginas indicadas al inicio de cada bloque, para dedicar la sesión 3 a los ejercicios. Crea también en GitHub el repositorio vacío `taller-git` que usa el bloque 6 y comprueba que puedes iniciar sesión.
 
 ---
 
 ## Sesión 3
 
-### Bloque 6 · Remotos (30 min)
+### Bloque 6 · Remotos (25 min)
 
 **Lee:** «Creando un repositorio remoto en GitHub» (p. 109), «¿Cómo enlazar un repositorio local con un repositorio remoto?» (p. 115), «Traer los cambios del repositorio remoto» (p. 117), «Escribiendo en el repositorio remoto» (p. 121) y «Trabajando con ramas en remoto» (p. 124). Si GitHub te pide contraseña, sigue «Configurando la conexión SSH con GitHub» (pp. 132–139).
 
-**Ejercicio:** crea en GitHub un repositorio público y vacío llamado `taller-git` y publica el que ya tienes:
+**Ejercicio:** publica tu repositorio en el `taller-git` público y vacío que creaste en GitHub como tarea:
 
 ```bash
 git remote add origin https://github.com/<tu-usuario>/taller-git.git
@@ -172,7 +183,7 @@ git pull
 
 **Control:** `git log --oneline origin/main` y `git log --oneline main` muestran lo mismo, y GitHub lista dos ramas.
 
-### Bloque 7 · Fork y pull request (35 min)
+### Bloque 7 · Fork y pull request (30 min)
 
 **Lee:** «¿Cómo hago una Pull Request al proyecto original?» (p. 151), «¿Cómo puedo sincronizar mi fork con el repositorio original?» (p. 160) y «¿Qué debo tener en cuenta para hacer una buena Pull Request?» (p. 209).
 
@@ -191,9 +202,9 @@ git pull
 
 **Control:** el PR aparece como *Merged* en el repositorio de tu pareja y tu `main` local incluye el commit fusionado.
 
-### Bloque 8 · GitHub flow (15 min)
+### Bloque 8 · GitHub flow (5 min)
 
-**Lee:** «GitHub Flow» (p. 177) y «Ship / Show / Ask» (p. 187).
+**Lee después de la sesión:** «GitHub Flow» (p. 177) y «Ship / Show / Ask» (p. 187). El tema se retoma en la semana 1.
 
 El curso usa GitHub flow: `main` siempre funciona, cada cambio vive en una rama corta, entra por pull request y la integración continua lo revisa antes de fusionarse. Es el mismo ciclo de la práctica 1.
 
