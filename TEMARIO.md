@@ -13,8 +13,8 @@ Cada tema enlaza las diapositivas de su semana cuando ya están publicadas: se a
 | 3 | U1 | 1.4 Construcción para la verificación: pruebas de unidad y TDD | P3 | [semana-03](https://jgdiaz19.github.io/pcs-curso/semana-03/semana-03.html) ([PDF](https://jgdiaz19.github.io/pcs-curso/semana-03/semana-03.pdf)) |
 | 4 | U2 | 2.1 Diseño en bloques: módulos, cohesión, acoplamiento y SOLID | P4 | [semana-04](https://jgdiaz19.github.io/pcs-curso/semana-04/semana-04.html) ([PDF](https://jgdiaz19.github.io/pcs-curso/semana-04/semana-04.pdf)) |
 | 5 | U2 | 2.2 Heurísticas de diseño y diseño detallado | P5 · **Examen parcial 1 (U1–U2)** | [semana-05](https://jgdiaz19.github.io/pcs-curso/semana-05/semana-05.html) ([PDF](https://jgdiaz19.github.io/pcs-curso/semana-05/semana-05.pdf)) |
-| 6 | U3 | 3.1 Técnicas de codificación y rutinas de alta calidad | P6 | pendiente |
-| 7 | U3 | 3.2 Revisión de código | P7 | pendiente |
+| 6 | U3 | 3.1 Técnicas de codificación y rutinas de alta calidad | P6 | [semana-06](https://jgdiaz19.github.io/pcs-curso/semana-06/semana-06.html) ([PDF](https://jgdiaz19.github.io/pcs-curso/semana-06/semana-06.pdf)) |
+| 7 | U3 | 3.2 Revisión de código | P7 | [semana-07](https://jgdiaz19.github.io/pcs-curso/semana-07/semana-07.html) ([PDF](https://jgdiaz19.github.io/pcs-curso/semana-07/semana-07.pdf)) |
 | 8 | U3 | 3.3 Programación defensiva | P8 | pendiente |
 | 9 | U3 | 3.4 Seguridad en el código | P9 | pendiente |
 | 10 | U4 | 4.1 Reutilización: construir para reutilizar y reutilizar al construir | P10 | pendiente |
