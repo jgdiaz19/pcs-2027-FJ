@@ -61,3 +61,5 @@ Todas trabajan el mismo sistema, la **Biblioteca Universitaria**: [presentación
 | 5 | Construcción de un módulo a partir de un diseño detallado ([diseño](semana-05/diseno.md)) | [practicas/p05.md](practicas/p05.md) |
 | 6 | Catálogo de code smells y refactorización con pruebas como red ([archivos de inicio](semana-06/README.md)) | [practicas/p06.md](practicas/p06.md) |
 | 7 | Revisión de código: hallazgos, comparación con IA y revisión cruzada ([archivos de inicio](semana-07/README.md)) | [practicas/p07.md](practicas/p07.md) |
+| 8 | Programación defensiva: validación, aserciones y manejo de errores ([archivos de inicio](semana-08/README.md)) | [practicas/p08.md](practicas/p08.md) |
+| 9 | Seguridad: auditoría y corrección del portal de la biblioteca ([archivos de inicio](semana-09/README.md)) | [practicas/p09.md](practicas/p09.md) |
