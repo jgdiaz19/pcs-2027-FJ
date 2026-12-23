@@ -45,7 +45,7 @@ El historial tiene 25 commits y todos los mensajes parecen inofensivos. `git bis
 3. Usa `git show <hash>` para ver el cambio y `git blame precio.mjs` para confirmar qué línea introdujo.
 4. Corrige el error en `main` con un commit `fix:` y comprueba que las pruebas pasan.
 
-**Ojo con el hash.** El script fija las fechas de los commits en la hora local de tu computadora, así que el hash del commit culpable es distinto en cada máquina. Tu hash no tiene que coincidir con el de tu compañero; lo que debe coincidir es el **mensaje** del commit que encuentras.
+**Diferencias en el hash.** El script fija las fechas de los commits en la hora local de tu computadora, así que el hash del commit culpable es distinto en cada máquina. Tu hash no tiene que coincidir con el de tu compañero; lo que debe coincidir es el **mensaje** del commit que encuentras.
 
 **Evidencia:** el hash y el mensaje del commit culpable, y una explicación de dos líneas de por qué el error solo aparece con tres o más productos.
 

@@ -23,7 +23,7 @@ Recórrela de arriba hacia abajo: primero lo que más cuesta corregir después. 
 **Pruebas**
 
 - [ ] Las pruebas fallarían si el código estuviera mal.
-- [ ] Hay pruebas de los límites y de los errores, no solo del caso feliz.
+- [ ] Hay pruebas de los límites y de los errores, además del caso normal.
 
 **Legibilidad**
 
