@@ -49,6 +49,8 @@ Libros y documentación del curso, con dónde conseguirlos y qué leer en cada a
 
 ## Prácticas
 
+Todas trabajan el mismo sistema, la **Biblioteca Universitaria**: [presentación del caso, reglas de negocio, diccionario de datos y esquema](biblioteca/README.md).
+
 | Semana | Práctica | Guía |
 | --- | --- | --- |
 | 0 | Diagnóstico de Git y GitHub ([semana 0](semana-00/README.md)) | [practicas/p00.md](practicas/p00.md) |
@@ -57,3 +59,5 @@ Libros y documentación del curso, con dónde conseguirlos y qué leer en cada a
 | 3 | Kata TDD en parejas | [practicas/p03.md](practicas/p03.md) |
 | 4 | De un módulo acoplado a interfaces e inyección de dependencias ([archivos de inicio](semana-04/README.md)) | [practicas/p04.md](practicas/p04.md) |
 | 5 | Construcción de un módulo a partir de un diseño detallado ([diseño](semana-05/diseno.md)) | [practicas/p05.md](practicas/p05.md) |
+| 6 | Catálogo de code smells y refactorización con pruebas como red ([archivos de inicio](semana-06/README.md)) | [practicas/p06.md](practicas/p06.md) |
+| 7 | Revisión de código: hallazgos, comparación con IA y revisión cruzada ([archivos de inicio](semana-07/README.md)) | [practicas/p07.md](practicas/p07.md) |

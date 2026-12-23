@@ -1,4 +1,4 @@
-// Código heredado: préstamos de la biblioteca de la Facultad.
+// Código heredado: préstamos de la biblioteca universitaria.
 // Funciona y está en uso, pero no tiene pruebas: lee y escribe archivos, usa el reloj
 // del sistema y "envía" los avisos con console.log. Nadie se atreve a cambiarlo.
 import { appendFileSync, readFileSync, writeFileSync } from "node:fs";
@@ -28,7 +28,7 @@ export function prestar(matricula: string, isbn: string): string {
   if (prestamos.filter((p) => p.matricula === matricula).length >= 3) return "limite";
   if (prestamos.filter((p) => p.isbn === isbn).length >= libro.ejemplares) return "sin-ejemplares";
   const hoy = new Date();
-  const vence = new Date(hoy.getTime() + 7 * 24 * 60 * 60 * 1000);
+  const vence = new Date(hoy.getTime() + 14 * 24 * 60 * 60 * 1000);
   prestamos.push({ matricula, isbn, inicio: hoy.toISOString(), vence: vence.toISOString() });
   writeFileSync("datos/prestamos.json", JSON.stringify(prestamos, null, 2));
   appendFileSync("datos/bitacora.log", `${hoy.toISOString()} PRESTAMO ${matricula} ${isbn}\n`);
@@ -48,7 +48,7 @@ export function devolver(matricula: string, isbn: string): number {
   const hoy = new Date();
   const retraso = hoy.getTime() - new Date(p.vence).getTime();
   let multa = 0;
-  if (retraso > 0) {
+  if (retraso > 2 * 60 * 60 * 1000) {
     multa = Math.ceil(retraso / (24 * 60 * 60 * 1000)) * 5;
     if (multa > 100) multa = 100;
   }

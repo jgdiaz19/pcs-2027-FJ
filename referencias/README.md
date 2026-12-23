@@ -36,6 +36,7 @@ Las páginas son las del índice del libro.
 
 Cada diapositiva del curso indica al pie la obra de la que proviene su contenido, con el capítulo, la sección o las páginas. Esta es la ficha completa de cada obra citada, en formato APA 7. Los libros con derechos de autor no se distribuyen aquí: consúltalos en la biblioteca de la UV o en el enlace del editor.
 
+- Bacchelli, A. y Bird, C. (2013). Expectations, outcomes, and challenges of modern code review. En *Proceedings of the 35th International Conference on Software Engineering* (pp. 712–721). IEEE. <https://www.microsoft.com/en-us/research/publication/expectations-outcomes-and-challenges-of-modern-code-review/>
 - Beck, K. (2002). *Test-driven development: By example*. Addison-Wesley.
 - Beck, K. y Andres, C. (2004). *Extreme programming explained: Embrace change* (2.ª ed.). Addison-Wesley.
 - Brooks, F. P. (1987). No silver bullet: Essence and accidents of software engineering. *Computer, 20*(4), 10–19. <https://doi.org/10.1109/MC.1987.1663532>
@@ -43,13 +44,16 @@ Cada diapositiva del curso indica al pie la obra de la que proviene su contenido
 - Cockburn, A. (2005). *Hexagonal architecture*. <https://alistair.cockburn.us/hexagonal-architecture/>
 - Conventional Commits. (2019). *Conventional Commits 1.0.0*. <https://www.conventionalcommits.org/es/v1.0.0/>
 - DeMillo, R. A., Lipton, R. J. y Sayward, F. G. (1978). Hints on test data selection: Help for the practicing programmer. *Computer, 11*(4), 34–41. <https://doi.org/10.1109/C-M.1978.218136>
+- Dristi, S. B. y Dwyer, M. B. (2026). *A differential fuzzing-based evaluation of functional equivalence in LLM-generated code refactorings* (arXiv:2602.15761). arXiv. <https://arxiv.org/abs/2602.15761>
 - Durán García, M. Á. (2023). *Aprendiendo Git y GitHub: Desde cero hasta buenas prácticas y estrategias de trabajo en equipo*. Leanpub. <https://leanpub.com/aprendiendo-git>
+- Fagan, M. E. (1976). Design and code inspections to reduce errors in program development. *IBM Systems Journal, 15*(3), 182–211. <https://doi.org/10.1147/sj.153.0182>
 - Feathers, M. C. (2004). *Working effectively with legacy code*. Prentice Hall.
 - Fowler, M. (2003). *UML distilled: A brief guide to the standard object modeling language* (3.ª ed.). Addison-Wesley.
 - Fowler, M. (2004). *Inversion of control containers and the dependency injection pattern*. martinfowler.com. <https://martinfowler.com/articles/injection.html>
 - Fowler, M. (2018). *Refactoring: Improving the design of existing code* (2.ª ed.). Addison-Wesley.
 - GitHub. (2026). *GitHub Copilot documentation*. <https://docs.github.com/es/copilot>
 - GitHub. (2026). *GitHub Docs*. <https://docs.github.com/es>
+- Google. (2019). *Google engineering practices documentation: Code review developer guide*. <https://google.github.io/eng-practices/review/>
 - Liskov, B. (1988). Data abstraction and hierarchy. *ACM SIGPLAN Notices, 23*(5), 17–34. <https://doi.org/10.1145/62139.62141>
 - Martin, R. C. (2002). *Agile software development: Principles, patterns, and practices*. Prentice Hall.
 - Martin, R. C. (2009). *Clean code: A handbook of agile software craftsmanship*. Prentice Hall.
@@ -68,6 +72,8 @@ Cada diapositiva del curso indica al pie la obra de la que proviene su contenido
 - OWASP Foundation. (2025). *OWASP Top 10:2025*. <https://owasp.org/Top10/>
 - Parnas, D. L. (1972). On the criteria to be used in decomposing systems into modules. *Communications of the ACM, 15*(12), 1053–1058. <https://doi.org/10.1145/361598.361623>
 - Perry, N., Srivastava, M., Kumar, D. y Boneh, D. (2023). Do users write more insecure code with AI assistants? En *Proceedings of the 2023 ACM SIGSAC Conference on Computer and Communications Security* (pp. 2785–2799). ACM. <https://doi.org/10.1145/3576915.3623157>
+- Slaughter, P. (2025). *Conventional Comments*. <https://conventionalcomments.org/>
+- SmartBear. (2026). *Best practices for code review*. <https://smartbear.com/learn/code-review/best-practices-for-peer-code-review/>
 - Spracklen, J., Wijewickrama, R., Sakib, A. H. M. N., Maiti, A., Viswanath, B. y Jadliwala, M. (2025). We have a package for you! A comprehensive analysis of package hallucinations by code generating LLMs. En *34th USENIX Security Symposium*. USENIX Association.
 - Stevens, W. P., Myers, G. J. y Constantine, L. L. (1974). Structured design. *IBM Systems Journal, 13*(2), 115–139. <https://doi.org/10.1147/sj.132.0115>
 - Thomas, D. y Hunt, A. (2019). *The pragmatic programmer: Your journey to mastery* (ed. 20.º aniversario). Addison-Wesley.

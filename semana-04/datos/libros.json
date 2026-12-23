@@ -1,5 +1,5 @@
 [
-  { "isbn": "978-0735619678", "titulo": "Code Complete", "ejemplares": 2 },
-  { "isbn": "978-0134494166", "titulo": "Clean Architecture", "ejemplares": 1 },
-  { "isbn": "978-1732102217", "titulo": "A Philosophy of Software Design", "ejemplares": 3 }
+  { "isbn": "978000000006", "titulo": "Clean Code", "ejemplares": 2 },
+  { "isbn": "978000000023", "titulo": "Arquitectura de software", "ejemplares": 1 },
+  { "isbn": "978000000008", "titulo": "Refactoring", "ejemplares": 2 }
 ]
