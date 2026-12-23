@@ -4,8 +4,8 @@ Archivos de inicio de la [práctica 6](../practicas/p06.md). Se descargan con `c
 
 | Archivo | Va en tu repositorio como | Para qué |
 | --- | --- | --- |
-| [`cafeteria.ts`](cafeteria.ts) | `src/cafeteria.ts` | Código heredado de la cafetería, con *code smells* |
-| [`cafeteria.test.ts`](cafeteria.test.ts) | `src/cafeteria.test.ts` | Red de 5 pruebas incompleta: se completa antes de refactorizar |
+| [`mostrador.ts`](mostrador.ts) | `src/mostrador.ts` | Código heredado del mostrador de la biblioteca, con *code smells* |
+| [`mostrador.test.ts`](mostrador.test.ts) | `src/mostrador.test.ts` | Red de 5 pruebas incompleta: se completa antes de refactorizar |
 | [`eslint.config.js`](eslint.config.js) | `eslint.config.js` | Límites de una rutina de calidad como errores. No se modifica |
 
 Diapositivas de la semana: [semana 6](https://jgdiaz19.github.io/pcs-curso/semana-06/semana-06.html) (en el navegador; flechas para avanzar, F para pantalla completa). También en PDF desde el [índice de presentaciones](https://jgdiaz19.github.io/pcs-curso/).

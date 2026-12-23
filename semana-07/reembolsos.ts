@@ -26,7 +26,7 @@ function porcentaje(solicitud: Solicitud): number {
   return 0;
 }
 
-/** Reembolsos de los talleres de extensión de la Facultad. */
+/** Reembolsos de los talleres de la biblioteca. */
 export class Reembolsos {
   private readonly procesadas: Solicitud[] = [];
   private readonly lista: Registro[] = [];

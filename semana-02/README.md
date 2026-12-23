@@ -4,8 +4,8 @@ Archivos de inicio de la [práctica 2](../practicas/p02.md). Se descargan con `c
 
 | Archivo | Va en tu repositorio como | Para qué |
 | --- | --- | --- |
-| [`estacionamiento.ts`](estacionamiento.ts) | `src/estacionamiento.ts` | Código heredado que vas a refactorizar |
-| [`estacionamiento.caracterizacion.test.ts`](estacionamiento.caracterizacion.test.ts) | `src/estacionamiento.caracterizacion.test.ts` | Pruebas que fijan el comportamiento actual. No se modifican |
+| [`multa.ts`](multa.ts) | `src/multa.ts` | Código heredado que vas a refactorizar |
+| [`multa.caracterizacion.test.ts`](multa.caracterizacion.test.ts) | `src/multa.caracterizacion.test.ts` | Pruebas que fijan el comportamiento actual. No se modifican |
 | [`eslint.config.js`](eslint.config.js) | `eslint.config.js` (reemplaza el de la plantilla) | Reglas de complejidad de la práctica, como errores |
 
 Diapositivas de la semana: [semana 2](https://jgdiaz19.github.io/pcs-curso/semana-02/semana-02.html) (en el navegador; flechas para avanzar, F para pantalla completa). También en PDF desde el [índice de presentaciones](https://jgdiaz19.github.io/pcs-curso/).

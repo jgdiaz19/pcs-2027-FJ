@@ -49,6 +49,8 @@ Libros y documentación del curso, con dónde conseguirlos y qué leer en cada a
 
 ## Prácticas
 
+Todas trabajan el mismo sistema, la **Biblioteca Universitaria**: [presentación del caso, reglamento y base de datos](biblioteca/README.md).
+
 | Semana | Práctica | Guía |
 | --- | --- | --- |
 | 0 | Diagnóstico de Git y GitHub ([semana 0](semana-00/README.md)) | [practicas/p00.md](practicas/p00.md) |

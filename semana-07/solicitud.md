@@ -2,7 +2,7 @@
 
 Esta es la solicitud que revisas en la [práctica 7](../practicas/p07.md). Léela como si acabara de llegar a tu equipo: tiene descripción, pruebas en verde y la CI sin errores.
 
-> **feat: reembolsos de talleres de extensión**
+> **feat: reembolsos de los talleres de la biblioteca**
 >
 > **Qué cambia.** Agrega la clase `Reembolsos`, que calcula cuánto se devuelve cuando alguien cancela su lugar en un taller.
 >
