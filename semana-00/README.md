@@ -5,7 +5,7 @@ La primera semana del curso asegura que todo el grupo maneje el flujo de trabajo
 | Sesión | Todo el grupo | Ruta A (6 o menos en el diagnóstico) | Ruta B (7 u 8 en el diagnóstico) |
 | --- | --- | --- | --- |
 | 1 | Encuadre del curso y [diagnóstico práctico](../practicas/p00.md) | | |
-| 2 | | [Taller guiado, parte 1](ruta-a.md#sesión-2): commits, deshacer, ramas y conflictos | [Entorno y práctica 1](ruta-b.md#sesión-2--entorno-y-práctica-1) |
+| 2 | | [Taller guiado, parte 1](ruta-a.md#sesión-2): commits, deshacer y ramas; [conflictos](ruta-a.md#tarea-antes-de-la-sesión-3) como tarea | [Entorno y práctica 1](ruta-b.md#sesión-2--entorno-y-práctica-1) |
 | 3 | | [Taller guiado, parte 2](ruta-a.md#sesión-3): remotos, fork, pull request y diagnóstico de cierre | [Reto avanzado](ruta-b.md#sesión-3--reto-avanzado) o monitoría |
 
 ## Archivos
