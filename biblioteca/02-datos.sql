@@ -13,33 +13,33 @@ INSERT INTO autores (nombre, nacionalidad) VALUES
   ('Eric Matthes', 'Estados Unidos'),
   ('Andrew S. Tanenbaum', 'Estados Unidos'),
   ('Thomas H. Cormen', 'Estados Unidos'),
-  ('Ana Torres', 'Mexico'),
+  ('Ana Torres', 'México'),
   ('Luis Mendoza', NULL);
 
 INSERT INTO libros (titulo, isbn, anio_publicacion, categoria, editorial, numero_paginas, precio, id_autor) VALUES
-  ('Fundamentos de Bases de Datos','978000000001',2021,'Bases de datos','Alpha',620,650.00,2),
-  ('Sistemas de Bases de Datos','978000000002',2020,'Bases de datos','Beta',710,780.00,1),
-  ('SQL para analisis de datos','978000000003',2024,'Bases de datos','Gamma',360,540.00,11),
-  ('PostgreSQL practico','978000000004',2025,'Bases de datos','Gamma',410,580.00,12),
-  ('Introduccion a SQL','978000000005',2018,'Bases de datos','Delta',290,300.00,3),
-  ('Clean Code','978000000006',2008,'Ingenieria de Software','Prentice',464,690.00,4),
-  ('Ingenieria de Software Moderna','978000000007',2023,'Ingenieria de Software','Omega',520,790.00,5),
-  ('Refactoring','978000000008',2019,'Ingenieria de Software','Addison',448,850.00,6),
-  ('Patrones para software mantenible','978000000009',2022,'Ingenieria de Software',NULL,390,610.00,11),
-  ('Programacion con Python','978000000010',2024,'Programacion','No Starch',544,720.00,8),
-  ('Python fluido','978000000011',2022,'Programacion','OReilly',1014,980.00,7),
-  ('Algoritmos esenciales','978000000012',2021,'Programacion','MIT Press',510,620.00,10),
-  ('Estructuras de datos con ejemplos','978000000013',2020,'Programacion','Sigma',430,560.00,10),
+  ('Fundamentos de Bases de Datos','978000000001',2021,'Bases de datos','Alpha',620,650.00,1),
+  ('Sistemas de Bases de Datos','978000000002',2020,'Bases de datos','Beta',710,780.00,2),
+  ('SQL para análisis de datos','978000000003',2024,'Bases de datos','Gamma',360,540.00,11),
+  ('PostgreSQL práctico','978000000004',2025,'Bases de datos','Gamma',410,580.00,12),
+  ('Introducción a SQL','978000000005',2018,'Bases de datos','Delta',290,300.00,3),
+  ('Clean Code','978000000006',2008,'Ingeniería de Software','Prentice',464,690.00,4),
+  ('Ingeniería de Software Moderna','978000000007',2023,'Ingeniería de Software','Omega',520,790.00,5),
+  ('Refactoring','978000000008',2019,'Ingeniería de Software','Addison',448,850.00,6),
+  ('Patrones para software mantenible','978000000009',2022,'Ingeniería de Software',NULL,390,610.00,11),
+  ('Programación con Python','978000000010',2024,'Programación','No Starch',544,720.00,8),
+  ('Python fluido','978000000011',2022,'Programación','O''Reilly',1014,980.00,7),
+  ('Algoritmos esenciales','978000000012',2021,'Programación','MIT Press',510,620.00,10),
+  ('Estructuras de datos con ejemplos','978000000013',2020,'Programación','Sigma',430,560.00,10),
   ('Redes de computadoras','978000000014',2021,'Redes','Pearson',960,920.00,9),
   ('Redes modernas y servicios','978000000015',2025,'Redes','Sigma',470,760.00,12),
   ('Seguridad en redes','978000000016',2023,'Seguridad','Omega',390,680.00,11),
-  ('Introduccion a la ciberseguridad','978000000017',2024,'Seguridad','Omega',340,490.00,12),
-  ('Datos, informacion y conocimiento','978000000018',2017,'Sistemas de informacion','Delta',250,280.00,11),
-  ('Analitica de datos aplicada','978000000019',2026,'Ciencia de datos','Gamma',430,880.00,12),
-  ('Mineria de Datos','978000000020',2022,'Ciencia de datos','Alpha',580,810.00,11),
-  ('Diseño de interfaces','978000000021',2021,'Interaccion Humano-Computadora','Beta',310,450.00,12),
-  ('Experiencia de usuario','978000000022',2023,'Interaccion Humano-Computadora',NULL,330,510.00,11),
-  ('Arquitectura de software','978000000023',2025,'Ingenieria de Software','Alpha',600,900.00,5),
+  ('Introducción a la ciberseguridad','978000000017',2024,'Seguridad','Omega',340,490.00,12),
+  ('Datos, información y conocimiento','978000000018',2017,'Sistemas de información','Delta',250,280.00,11),
+  ('Analítica de datos aplicada','978000000019',2026,'Ciencia de datos','Gamma',430,880.00,12),
+  ('Minería de Datos','978000000020',2022,'Ciencia de datos','Alpha',580,810.00,11),
+  ('Diseño de interfaces','978000000021',2021,'Interacción Humano-Computadora','Beta',310,450.00,12),
+  ('Experiencia de usuario','978000000022',2023,'Interacción Humano-Computadora',NULL,330,510.00,11),
+  ('Arquitectura de software','978000000023',2025,'Ingeniería de Software','Alpha',600,900.00,5),
   ('Bases de Datos Distribuidas','978000000024',2026,'Bases de datos','Alpha',480,840.00,2);
 
 -- Un ejemplar por libro (id_ejemplar = id_libro) y un segundo ejemplar de cuatro títulos.
@@ -53,16 +53,16 @@ INSERT INTO ejemplares (id_libro, codigo, estado) VALUES
 
 -- Matrículas ficticias.
 INSERT INTO usuarios (matricula, nombre, tipo_usuario, carrera, activo) VALUES
-  ('S24000001', 'Andrea Lopez','Estudiante','Ingenieria de Software',TRUE),
-  ('S24000002', 'Carlos Mendez','Estudiante','Ingenieria de Software',TRUE),
-  ('S24000003', 'Fernanda Ruiz','Estudiante','Tecnologias de la Informacion',TRUE),
+  ('S24000001', 'Andrea López','Estudiante','Ingeniería de Software',TRUE),
+  ('S24000002', 'Carlos Méndez','Estudiante','Ingeniería de Software',TRUE),
+  ('S24000003', 'Fernanda Ruiz','Estudiante','Tecnologías de la Información',TRUE),
   (NULL, 'Miguel Santos','Docente', NULL,TRUE),
-  ('S24000005', 'Laura Perez','Estudiante','Administracion',TRUE),
-  (NULL, 'Jose Ramirez','Administrativo',NULL,TRUE),
-  ('S24000007', 'Sofia Hernandez','Estudiante','Ingenieria de Software',FALSE),
+  ('S24000005', 'Laura Pérez','Estudiante','Administración',TRUE),
+  (NULL, 'José Ramírez','Administrativo',NULL,TRUE),
+  ('S24000007', 'Sofía Hernández','Estudiante','Ingeniería de Software',FALSE),
   (NULL, 'Daniel Cruz','Docente', NULL,TRUE),
-  ('S24000009', 'Mariana Vega','Estudiante','Contaduria',TRUE),
-  ('S24000010', 'Ricardo Flores','Estudiante','Ingenieria de Software',TRUE);
+  ('S24000009', 'Mariana Vega','Estudiante','Contaduría',TRUE),
+  ('S24000010', 'Ricardo Flores','Estudiante','Ingeniería de Software',TRUE);
 
 INSERT INTO prestamos (id_ejemplar, id_usuario, fecha_prestamo, fecha_devolucion, fecha_devolucion_real) VALUES
   (2,1,'2026-08-01','2026-08-15','2026-08-14'),
@@ -84,7 +84,8 @@ INSERT INTO prestamos (id_ejemplar, id_usuario, fecha_prestamo, fecha_devolucion
   (23,10,'2026-09-10','2026-09-24',NULL),
   (24,6,'2026-09-11','2026-09-25',NULL);
 
--- El préstamo 2 se devolvió un día tarde.
+-- El préstamo 2 se devolvió un día tarde. Los préstamos y la multa son anteriores al reglamento 2027:
+-- por eso la multa no lleva el descuento de primer retraso y hay préstamos a personas con un libro vencido.
 INSERT INTO multas (id_prestamo, dias_retraso, monto, pagada) VALUES (2, 1, 5, TRUE);
 
 -- Talleres: el tema se repite en dos horarios para el caso «repetido».

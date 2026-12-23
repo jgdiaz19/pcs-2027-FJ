@@ -58,7 +58,7 @@ Ahora haz tres commits más por tu cuenta, cada uno con un solo cambio y un mens
 
 **Lee:** «¿Cómo puedo ignorar archivos?» (p. 56), «¿Cómo puedo deshacer mis cambios?» (p. 53) y «¿Debería alterar el historial de mi proyecto?» (p. 207).
 
-Deshacer tiene tres casos distintos:
+El comando para deshacer depende de la situación:
 
 | Situación | Comando | ¿Reescribe historia? |
 | --- | --- | --- |
@@ -205,6 +205,6 @@ Repite la [práctica 0](../practicas/p00.md) en tu repositorio `pcs-p00`, sin IA
 
 Si al final de la sesión aún te faltan tareas, termínalas antes de la primera sesión de la semana 1 y avisa al docente para que vuelva a calificar.
 
-## Si te atoras
+## Solución de problemas
 
 El capítulo «Errores comunes en Git y sus soluciones» (p. 299) cubre los tropiezos típicos: commit con mensaje incorrecto (p. 303), error al hacer push (p. 308) y commits en la rama principal que debían ir en otra (p. 309).

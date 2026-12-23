@@ -26,7 +26,7 @@ Las páginas son las del índice del libro.
 | 6 | Remotos | «Creando un repositorio remoto en GitHub» (p. 109), «¿Cómo enlazar un repositorio local con un repositorio remoto?» (p. 115), «Traer los cambios del repositorio remoto» (p. 117), «Escribiendo en el repositorio remoto» (p. 121), «Trabajando con ramas en remoto» (p. 124); SSH: «Configurando la conexión SSH con GitHub» (pp. 132–139) |
 | 7 | Fork y pull request | «¿Cómo hago una Pull Request al proyecto original?» (p. 151), «¿Cómo puedo sincronizar mi fork con el repositorio original?» (p. 160), «¿Qué debo tener en cuenta para hacer una buena Pull Request?» (p. 209), «¿Cómo debería revisar una Pull Request?» (p. 227) |
 | 8 | GitHub flow | «GitHub Flow» (p. 177), «Ship / Show / Ask» (p. 187) |
-| Si te atoras | Errores comunes | «Errores comunes en Git y sus soluciones» (p. 299): mensaje de commit incorrecto (p. 303), error al hacer push (p. 308), commits en la rama principal que debían ir en otra (p. 309) |
+| Solución de problemas | Errores comunes | «Errores comunes en Git y sus soluciones» (p. 299): mensaje de commit incorrecto (p. 303), error al hacer push (p. 308), commits en la rama principal que debían ir en otra (p. 309) |
 
 ## Alternativa gratuita: Pro Git
 
@@ -40,6 +40,7 @@ Cada diapositiva del curso indica al pie la obra de la que proviene su contenido
 - Beck, K. (2002). *Test-driven development: By example*. Addison-Wesley.
 - Beck, K. y Andres, C. (2004). *Extreme programming explained: Embrace change* (2.ª ed.). Addison-Wesley.
 - Brooks, F. P. (1987). No silver bullet: Essence and accidents of software engineering. *Computer, 20*(4), 10–19. <https://doi.org/10.1109/MC.1987.1663532>
+- Campbell, G. A. (2017). *Cognitive complexity: A new way of measuring understandability*. SonarSource. <https://www.sonarsource.com/resources/cognitive-complexity/>
 - Chacon, S. y Straub, B. (2014). *Pro Git* (2.ª ed.). Apress. <https://git-scm.com/book/es>
 - Cockburn, A. (2005). *Hexagonal architecture*. <https://alistair.cockburn.us/hexagonal-architecture/>
 - Conventional Commits. (2019). *Conventional Commits 1.0.0*. <https://www.conventionalcommits.org/es/v1.0.0/>

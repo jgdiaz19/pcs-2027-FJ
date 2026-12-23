@@ -11,7 +11,7 @@ El contenido se organiza en cuatro unidades y el proyecto integrador, a lo largo
 
 | Unidad | Semanas | Temas |
 | --- | --- | --- |
-| U1 · Fundamentos de la construcción | 0 a 3 | Git y GitHub · qué es construir · complejidad y cambio · pruebas y TDD |
+| U1 · Fundamentos de la construcción | 0 a 3 | Git y GitHub · concepto de construcción · complejidad y cambio · pruebas y TDD |
 | U2 · Diseño en la construcción | 4 y 5 | Diseño en bloques · diseño detallado · examen parcial 1 |
 | U3 · Calidad en el código | 6 a 9 | Rutinas de calidad · revisión de código · programación defensiva · seguridad |
 | U4 · Construcción de programas | 10 y 11 | Reutilización · depuración e integración · examen parcial 2 |
@@ -57,7 +57,7 @@ Todas trabajan el mismo sistema, la **Biblioteca Universitaria**: [presentación
 | 1 | Entorno de construcción y primer pull request | [practicas/p01.md](practicas/p01.md) |
 | 2 | Reducir la complejidad de un programa heredado y medir el impacto de un cambio ([archivos de inicio](semana-02/README.md)) | [practicas/p02.md](practicas/p02.md) |
 | 3 | Kata TDD en parejas | [practicas/p03.md](practicas/p03.md) |
-| 4 | De un módulo acoplado a interfaces e inyección de dependencias ([archivos de inicio](semana-04/README.md)) | [practicas/p04.md](practicas/p04.md) |
+| 4 | Desacoplamiento de un módulo mediante interfaces e inyección de dependencias ([archivos de inicio](semana-04/README.md)) | [practicas/p04.md](practicas/p04.md) |
 | 5 | Construcción de un módulo a partir de un diseño detallado ([diseño](semana-05/diseno.md)) | [practicas/p05.md](practicas/p05.md) |
 | 6 | Catálogo de code smells y refactorización con pruebas como red ([archivos de inicio](semana-06/README.md)) | [practicas/p06.md](practicas/p06.md) |
 | 7 | Revisión de código: hallazgos, comparación con IA y revisión cruzada ([archivos de inicio](semana-07/README.md)) | [practicas/p07.md](practicas/p07.md) |
