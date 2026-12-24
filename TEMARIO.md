@@ -17,8 +17,8 @@ Cada tema enlaza las diapositivas de su semana cuando ya están publicadas: se a
 | 7 | U3 | 3.2 Revisión de código | P7 | [semana-07](https://jgdiaz19.github.io/pcs-curso/semana-07/semana-07.html) ([PDF](https://jgdiaz19.github.io/pcs-curso/semana-07/semana-07.pdf)) |
 | 8 | U3 | 3.3 Programación defensiva | P8 | [semana-08](https://jgdiaz19.github.io/pcs-curso/semana-08/semana-08.html) ([PDF](https://jgdiaz19.github.io/pcs-curso/semana-08/semana-08.pdf)) |
 | 9 | U3 | 3.4 Seguridad en el código | P9 | [semana-09](https://jgdiaz19.github.io/pcs-curso/semana-09/semana-09.html) ([PDF](https://jgdiaz19.github.io/pcs-curso/semana-09/semana-09.pdf)) |
-| 10 | U4 | 4.1 Reutilización: construir para reutilizar y reutilizar al construir | P10 | pendiente |
-| 11 | U4 | 4.2 Codificación, depuración y pruebas de integración | P11 · **Examen parcial 2 (U3–U4)** | pendiente |
+| 10 | U4 | 4.1 Reutilización: construir para reutilizar y reutilizar al construir | P10 | [semana-10](https://jgdiaz19.github.io/pcs-curso/semana-10/semana-10.html) ([PDF](https://jgdiaz19.github.io/pcs-curso/semana-10/semana-10.pdf)) |
+| 11 | U4 | 4.2 Codificación, depuración y pruebas de integración | P11 · **Examen parcial 2 (U3–U4)** | [semana-11](https://jgdiaz19.github.io/pcs-curso/semana-11/semana-11.html) ([PDF](https://jgdiaz19.github.io/pcs-curso/semana-11/semana-11.pdf)) |
 | 12 | PI | PI.1 Arranque: requisitos, diseño detallado, repositorio y CI | Entregable 1 | pendiente |
 | 13 | PI | PI.2 Construcción iterativa con revisión de código | Entregable 2 | pendiente |
 | 14 | PI | PI.3 Cierre, pruebas de integración y exposición | Entregable 3 | pendiente |
