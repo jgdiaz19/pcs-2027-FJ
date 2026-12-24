@@ -47,15 +47,20 @@ Cada diapositiva del curso indica al pie la obra de la que proviene su contenido
 - DeMillo, R. A., Lipton, R. J. y Sayward, F. G. (1978). Hints on test data selection: Help for the practicing programmer. *Computer, 11*(4), 34–41. <https://doi.org/10.1109/C-M.1978.218136>
 - Dristi, S. B. y Dwyer, M. B. (2026). *A differential fuzzing-based evaluation of functional equivalence in LLM-generated code refactorings* (arXiv:2602.15761). arXiv. <https://arxiv.org/abs/2602.15761>
 - Durán García, M. Á. (2023). *Aprendiendo Git y GitHub: Desde cero hasta buenas prácticas y estrategias de trabajo en equipo*. Leanpub. <https://leanpub.com/aprendiendo-git>
+- ElectricSQL. (2026). *PGlite documentation*. <https://pglite.dev/docs/>
 - Fagan, M. E. (1976). Design and code inspections to reduce errors in program development. *IBM Systems Journal, 15*(3), 182–211. <https://doi.org/10.1147/sj.153.0182>
 - Feathers, M. C. (2004). *Working effectively with legacy code*. Prentice Hall.
+- Forward Email. (2026). *SuperTest* [Documentación]. <https://github.com/forwardemail/supertest>
 - Fowler, M. (2003). *UML distilled: A brief guide to the standard object modeling language* (3.ª ed.). Addison-Wesley.
 - Fowler, M. (2004). *Inversion of control containers and the dependency injection pattern*. martinfowler.com. <https://martinfowler.com/articles/injection.html>
 - Fowler, M. (2018). *Refactoring: Improving the design of existing code* (2.ª ed.). Addison-Wesley.
 - GitHub. (2026). *GitHub Copilot documentation*. <https://docs.github.com/es/copilot>
 - GitHub. (2026). *GitHub Docs*. <https://docs.github.com/es>
 - Google. (2019). *Google engineering practices documentation: Code review developer guide*. <https://google.github.io/eng-practices/review/>
+- Kang, S., Chen, B., Yoo, S. y Lou, J.-G. (2025). Explainable automated debugging via large language model-driven scientific debugging. *Empirical Software Engineering, 30*, artículo 45. <https://doi.org/10.1007/s10664-024-10594-x>
 - King, A. (2019, 5 de noviembre). *Parse, don't validate*. <https://lexi-lambda.github.io/blog/2019/11/05/parse-don-t-validate/>
+- Krueger, C. W. (1992). Software reuse. *ACM Computing Surveys, 24*(2), 131–183. <https://doi.org/10.1145/130844.130856>
+- Lacan, O. (2023). *Mantenga un registro de cambios 1.1.0*. <https://keepachangelog.com/es-ES/1.1.0/>
 - Liskov, B. (1988). Data abstraction and hierarchy. *ACM SIGPLAN Notices, 23*(5), 17–34. <https://doi.org/10.1145/62139.62141>
 - Martin, R. C. (2002). *Agile software development: Principles, patterns, and practices*. Prentice Hall.
 - Martin, R. C. (2009). *Clean code: A handbook of agile software craftsmanship*. Prentice Hall.
@@ -66,17 +71,20 @@ Cada diapositiva del curso indica al pie la obra de la que proviene su contenido
 - Meyer, B. (1988). *Object-oriented software construction*. Prentice Hall.
 - Meyer, B. (1992). Applying "design by contract". *Computer, 25*(10), 40–51. <https://doi.org/10.1109/2.161279>
 - Microsoft. (2026). *The TypeScript handbook*. <https://www.typescriptlang.org/docs/handbook/>
+- Microsoft. (2026). *Visual Studio Code: Node.js debugging*. <https://code.visualstudio.com/docs/nodejs/nodejs-debugging>
 - Minsky, Y. (2011, 19 de abril). *Effective ML revisited*. Jane Street Tech Blog. <https://blog.janestreet.com/effective-ml-revisited/>
 - Myers, G. J., Sandler, C. y Badgett, T. (2011). *The art of software testing* (3.ª ed.). Wiley.
 - npm. (2026). *npm Docs*. <https://docs.npmjs.com/>
 - Object Management Group. (2017). *OMG Unified Modeling Language (OMG UML), version 2.5.1*. <https://www.omg.org/spec/UML/2.5.1>
 - OpenJS Foundation. (2026). *ESLint: Rules reference*. <https://eslint.org/docs/latest/rules/>
+- OpenJS Foundation. (2026). *Express* [Documentación]. <https://expressjs.com/es/>
 - OpenJS Foundation. (2026). *Node.js documentation*. <https://nodejs.org/docs/latest-v24.x/api/>
 - Ousterhout, J. (2021). *A philosophy of software design* (2.ª ed.). Yaknyam Press.
 - OWASP Foundation. (2025). *OWASP Top 10:2025*. <https://owasp.org/Top10/>
 - OWASP Foundation. (2026). *OWASP Cheat Sheet Series*. <https://cheatsheetseries.owasp.org/>
 - Parnas, D. L. (1972). On the criteria to be used in decomposing systems into modules. *Communications of the ACM, 15*(12), 1053–1058. <https://doi.org/10.1145/361598.361623>
 - Perry, N., Srivastava, M., Kumar, D. y Boneh, D. (2023). Do users write more insecure code with AI assistants? En *Proceedings of the 2023 ACM SIGSAC Conference on Computer and Communications Security* (pp. 2785–2799). ACM. <https://doi.org/10.1145/3576915.3623157>
+- Preston-Werner, T. (2013). *Versionado Semántico 2.0.0*. <https://semver.org/lang/es/>
 - Saltzer, J. H. y Schroeder, M. D. (1975). The protection of information in computer systems. *Proceedings of the IEEE, 63*(9), 1278–1308. <https://doi.org/10.1109/PROC.1975.9939>
 - Semgrep. (2026). *Semgrep documentation*. <https://semgrep.dev/docs/>
 - Slaughter, P. (2025). *Conventional Comments*. <https://conventionalcomments.org/>
@@ -89,4 +97,6 @@ Cada diapositiva del curso indica al pie la obra de la que proviene su contenido
 - Vitest. (2026). *Vitest: Next generation testing framework* [Documentación]. <https://vitest.dev/>
 - Washizaki, H. (Ed.). (2024). *Guide to the software engineering body of knowledge (SWEBOK Guide), version 4.0*. IEEE Computer Society. <https://www.computer.org/education/bodies-of-knowledge/software-engineering>
 - Williams, L. y Kessler, R. (2002). *Pair programming illuminated*. Addison-Wesley.
+- Winters, T., Manshreck, T. y Wright, H. (Eds.). (2020). *Software engineering at Google: Lessons learned from programming over time*. O'Reilly. <https://abseil.io/resources/swe-book>
+- Zeller, A. (2009). *Why programs fail: A guide to systematic debugging* (2.ª ed.). Morgan Kaufmann.
 - Zod. (2026). *Zod: TypeScript-first schema validation* [Documentación]. <https://zod.dev/>

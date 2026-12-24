@@ -2,7 +2,7 @@
 
 Todas las prácticas usan el mismo sistema: la biblioteca de una universidad que presta libros, organiza talleres y cobra servicios en su mostrador. Aquí está lo que comparten; las reglas exactas de cada práctica están en su guía. Si una guía y esta página difieren, vale la guía.
 
-No necesitas haber trabajado antes con este caso ni instalar una base de datos para las prácticas 0 a 9.
+No necesitas haber trabajado antes con este caso ni instalar una base de datos en ninguna práctica: la 9 y la 11 incluyen la suya como paquete o módulo de Node.js.
 
 ## Qué hace el sistema
 
@@ -33,6 +33,8 @@ Lo usan tres tipos de persona: **estudiante**, **docente** y **administrativo**.
 | 7 | [P7](../practicas/p07.md) | Reembolsar talleres cancelados |
 | 8 | [P8](../practicas/p08.md) | Recibir solicitudes de préstamo desde la terminal de autoservicio |
 | 9 | [P9](../practicas/p09.md) | Consultar el catálogo y los préstamos en el portal |
+| 10 | [P10](../practicas/p10.md) | Compartir las reglas de préstamo y multa entre sistemas |
+| 11 | [P11](../practicas/p11.md) | Prestar y devolver por medio de una API con base de datos |
 
 Cada práctica empieza con sus propios archivos: no depende de que hayas terminado la anterior. El proyecto integrador (semanas 12 a 14) usa **otro tema**, que elige tu equipo.
 
