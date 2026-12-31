@@ -19,6 +19,7 @@ Recórrela de arriba hacia abajo: primero lo que más cuesta corregir después. 
 - [ ] Cada función o clase tiene un solo propósito y está en el lugar correcto.
 - [ ] No modifica datos que no le pertenecen (parámetros, listas internas).
 - [ ] No hay más de lo que se pidió.
+- [ ] El costo es razonable para el volumen real: ningún método que recorre, copia u ordena está dentro de un ciclo que crece con los datos, o está justificado. Si lo comento, indico el volumen y una medición.
 
 **Pruebas**
 

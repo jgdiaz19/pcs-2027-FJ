@@ -44,9 +44,11 @@ Cada diapositiva del curso indica al pie la obra de la que proviene su contenido
 - Chacon, S. y Straub, B. (2014). *Pro Git* (2.ª ed.). Apress. <https://git-scm.com/book/es>
 - Cockburn, A. (2005). *Hexagonal architecture*. <https://alistair.cockburn.us/hexagonal-architecture/>
 - Conventional Commits. (2019). *Conventional Commits 1.0.0*. <https://www.conventionalcommits.org/es/v1.0.0/>
+- Cormen, T. H., Leiserson, C. E., Rivest, R. L. y Stein, C. (2022). *Introduction to algorithms* (4.ª ed.). MIT Press.
 - DeMillo, R. A., Lipton, R. J. y Sayward, F. G. (1978). Hints on test data selection: Help for the practicing programmer. *Computer, 11*(4), 34–41. <https://doi.org/10.1109/C-M.1978.218136>
 - Dristi, S. B. y Dwyer, M. B. (2026). *A differential fuzzing-based evaluation of functional equivalence in LLM-generated code refactorings* (arXiv:2602.15761). arXiv. <https://arxiv.org/abs/2602.15761>
 - Durán García, M. Á. (2023). *Aprendiendo Git y GitHub: Desde cero hasta buenas prácticas y estrategias de trabajo en equipo*. Leanpub. <https://leanpub.com/aprendiendo-git>
+- Ecma International. (2026). *ECMAScript® language specification* (ECMA-262). <https://tc39.es/ecma262/>
 - ElectricSQL. (2026). *PGlite documentation*. <https://pglite.dev/docs/>
 - Fagan, M. E. (1976). Design and code inspections to reduce errors in program development. *IBM Systems Journal, 15*(3), 182–211. <https://doi.org/10.1147/sj.153.0182>
 - Feathers, M. C. (2004). *Working effectively with legacy code*. Prentice Hall.
@@ -59,6 +61,8 @@ Cada diapositiva del curso indica al pie la obra de la que proviene su contenido
 - Google. (2019). *Google engineering practices documentation: Code review developer guide*. <https://google.github.io/eng-practices/review/>
 - Kang, S., Chen, B., Yoo, S. y Lou, J.-G. (2025). Explainable automated debugging via large language model-driven scientific debugging. *Empirical Software Engineering, 30*, artículo 45. <https://doi.org/10.1007/s10664-024-10594-x>
 - King, A. (2019, 5 de noviembre). *Parse, don't validate*. <https://lexi-lambda.github.io/blog/2019/11/05/parse-don-t-validate/>
+- Knuth, D. E. (1974). Structured programming with go to statements. *ACM Computing Surveys, 6*(4), 261–301. <https://doi.org/10.1145/356635.356640>
+- Knuth, D. E. (1976). Big omicron and big omega and big theta. *ACM SIGACT News, 8*(2), 18–24. <https://doi.org/10.1145/1008328.1008329>
 - Krueger, C. W. (1992). Software reuse. *ACM Computing Surveys, 24*(2), 131–183. <https://doi.org/10.1145/130844.130856>
 - Lacan, O. (2023). *Mantenga un registro de cambios 1.1.0*. <https://keepachangelog.com/es-ES/1.1.0/>
 - Liskov, B. (1988). Data abstraction and hierarchy. *ACM SIGPLAN Notices, 23*(5), 17–34. <https://doi.org/10.1145/62139.62141>
@@ -86,6 +90,7 @@ Cada diapositiva del curso indica al pie la obra de la que proviene su contenido
 - Perry, N., Srivastava, M., Kumar, D. y Boneh, D. (2023). Do users write more insecure code with AI assistants? En *Proceedings of the 2023 ACM SIGSAC Conference on Computer and Communications Security* (pp. 2785–2799). ACM. <https://doi.org/10.1145/3576915.3623157>
 - Preston-Werner, T. (2013). *Versionado Semántico 2.0.0*. <https://semver.org/lang/es/>
 - Saltzer, J. H. y Schroeder, M. D. (1975). The protection of information in computer systems. *Proceedings of the IEEE, 63*(9), 1278–1308. <https://doi.org/10.1109/PROC.1975.9939>
+- Sedgewick, R. y Wayne, K. (2011). *Algorithms* (4.ª ed.). Addison-Wesley. <https://algs4.cs.princeton.edu/>
 - Semgrep. (2026). *Semgrep documentation*. <https://semgrep.dev/docs/>
 - Slaughter, P. (2025). *Conventional Comments*. <https://conventionalcomments.org/>
 - SmartBear. (2026). *Best practices for code review*. <https://smartbear.com/learn/code-review/best-practices-for-peer-code-review/>
@@ -100,3 +105,4 @@ Cada diapositiva del curso indica al pie la obra de la que proviene su contenido
 - Winters, T., Manshreck, T. y Wright, H. (Eds.). (2020). *Software engineering at Google: Lessons learned from programming over time*. O'Reilly. <https://abseil.io/resources/swe-book>
 - Zeller, A. (2009). *Why programs fail: A guide to systematic debugging* (2.ª ed.). Morgan Kaufmann.
 - Zod. (2026). *Zod: TypeScript-first schema validation* [Documentación]. <https://zod.dev/>
+- Zünd, S. (2018, 28 de septiembre). *Getting things sorted in V8*. V8. <https://v8.dev/blog/array-sort>
