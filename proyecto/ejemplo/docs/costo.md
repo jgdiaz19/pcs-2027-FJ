@@ -8,20 +8,20 @@
 
 ## Costo en el peor caso
 
-| Versión | Operación que se repite | Costo |
-| --- | --- | --- |
-| Primera: `filter` dentro de `map` | Comparar cada préstamo con cada bicicleta | O(n · p) |
-| Actual: `Map` con el conteo | Un recorrido de los préstamos y otro de las bicicletas | O(n + p) |
+| Versión                           | Operación que se repite                                | Costo    |
+| --------------------------------- | ------------------------------------------------------ | -------- |
+| Primera: `filter` dentro de `map` | Comparar cada préstamo con cada bicicleta              | O(n · p) |
+| Actual: `Map` con el conteo       | Un recorrido de los préstamos y otro de las bicicletas | O(n + p) |
 
 ## Medición
 
 Node.js 22 en un contenedor de Linux. Mediana de 7 ejecuciones, en milisegundos. Hay 10 préstamos por bicicleta, de modo que al duplicar n también se duplica p.
 
 | Bicicletas (n) | Préstamos (p) | Primera versión | Versión actual |
-| --- | --- | --- | --- |
-| 1 000 | 10 000 | 13.5 | 0.5 |
-| 2 000 | 20 000 | 47.4 | 0.5 |
-| 4 000 | 40 000 | 191.6 | 1.3 |
+| -------------- | ------------- | --------------- | -------------- |
+| 1 000          | 10 000        | 13.5            | 0.5            |
+| 2 000          | 20 000        | 47.4            | 0.5            |
+| 4 000          | 40 000        | 191.6           | 1.3            |
 
 Al duplicar el volumen, el tiempo de la primera versión se multiplica por 3.5 y por 4.0, lo que es consistente con O(n · p). Los tiempos de la versión actual son tan cortos que una medición no permite distinguir su crecimiento.
 

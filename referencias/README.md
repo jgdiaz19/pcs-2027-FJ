@@ -49,6 +49,7 @@ Cada diapositiva del curso indica al pie la obra de la que proviene su contenido
 - Conventional Commits. (2019). *Conventional Commits 1.0.0*. <https://www.conventionalcommits.org/es/v1.0.0/>
 - Cormen, T. H., Leiserson, C. E., Rivest, R. L. y Stein, C. (2022). *Introduction to algorithms* (4.ª ed.). MIT Press.
 - DeMillo, R. A., Lipton, R. J. y Sayward, F. G. (1978). Hints on test data selection: Help for the practicing programmer. *Computer, 11*(4), 34–41. <https://doi.org/10.1109/C-M.1978.218136>
+- Doumont, J. (2009). *Trees, maps, and theorems: Effective communication for rational minds*. Principiae.
 - Dristi, S. B. y Dwyer, M. B. (2026). *A differential fuzzing-based evaluation of functional equivalence in LLM-generated code refactorings* (arXiv:2602.15761). arXiv. <https://arxiv.org/abs/2602.15761>
 - Durán García, M. Á. (2023). *Aprendiendo Git y GitHub: Desde cero hasta buenas prácticas y estrategias de trabajo en equipo*. Leanpub. <https://leanpub.com/aprendiendo-git>
 - Ecma International. (2026). *ECMAScript® language specification* (ECMA-262). <https://tc39.es/ecma262/>
