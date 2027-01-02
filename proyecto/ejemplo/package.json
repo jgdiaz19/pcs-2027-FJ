@@ -1,0 +1,40 @@
+{
+  "name": "bicicletas-campus",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Ejemplo del proyecto integrador: préstamo de bicicletas del campus",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "tsx src/principal.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "coverage": "vitest run --coverage",
+    "check": "npm run typecheck && npm run lint && npm run format:check && npm run coverage"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.19.5",
+    "@types/supertest": "^7.2.1",
+    "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.2",
+    "supertest": "^7.3.2",
+    "tsx": "^4.23.18",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.75.0",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "express": "^5.3.0",
+    "zod": "^4.6.7"
+  }
+}

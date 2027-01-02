@@ -49,7 +49,7 @@ Libros y documentación del curso, con dónde conseguirlos y qué leer en cada a
 
 ## Prácticas
 
-Todas trabajan el mismo sistema, la **Biblioteca Universitaria**: [presentación del caso, reglas de negocio, diccionario de datos y esquema](biblioteca/README.md).
+Todas las prácticas trabajan el mismo sistema, la **Biblioteca Universitaria**: [presentación del caso, reglas de negocio, diccionario de datos y esquema](biblioteca/README.md).
 
 | Semana | Práctica | Guía |
 | --- | --- | --- |
@@ -65,3 +65,13 @@ Todas trabajan el mismo sistema, la **Biblioteca Universitaria**: [presentación
 | 9 | Seguridad: auditoría y corrección del portal de la biblioteca ([archivos de inicio](semana-09/README.md)) | [practicas/p09.md](practicas/p09.md) |
 | 10 | Reutilización: paquete versionado con las reglas de la biblioteca ([archivos de inicio](semana-10/README.md)) | [practicas/p10.md](practicas/p10.md) |
 | 11 | Depuración y pruebas de integración de la API de préstamos ([archivos de inicio](semana-11/README.md)) | [practicas/p11.md](practicas/p11.md) |
+
+## Proyecto integrador
+
+Semanas 12 a 14, en equipos de 3 o 4 personas: [guía del proyecto](proyecto/README.md), [catálogo de temas](proyecto/temas.md), [rúbricas](proyecto/rubricas.md) y [ejemplo que funciona](proyecto/ejemplo/README.md).
+
+| Semana | Entregable | Guía |
+| --- | --- | --- |
+| 12 | Alcance, diseño detallado y repositorio con CI ([semana 12](semana-12/README.md)) | [proyecto/entregable-1.md](proyecto/entregable-1.md) |
+| 13 | Funcionalidad principal, revisión cruzada y análisis de costo ([semana 13](semana-13/README.md)) | [proyecto/entregable-2.md](proyecto/entregable-2.md) |
+| 14 | Producto final, reporte y exposición ([semana 14](semana-14/README.md)) | [proyecto/entregable-3.md](proyecto/entregable-3.md) |

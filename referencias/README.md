@@ -39,13 +39,17 @@ Cada diapositiva del curso indica al pie la obra de la que proviene su contenido
 - Bacchelli, A. y Bird, C. (2013). Expectations, outcomes, and challenges of modern code review. En *Proceedings of the 35th International Conference on Software Engineering* (pp. 712–721). IEEE. <https://www.microsoft.com/en-us/research/publication/expectations-outcomes-and-challenges-of-modern-code-review/>
 - Beck, K. (2002). *Test-driven development: By example*. Addison-Wesley.
 - Beck, K. y Andres, C. (2004). *Extreme programming explained: Embrace change* (2.ª ed.). Addison-Wesley.
+- Becker, J., Rush, N., Barnes, E. y Rein, D. (2025). *Measuring the impact of early-2025 AI on experienced open-source developer productivity* (arXiv:2507.09089). arXiv. <https://arxiv.org/abs/2507.09089>
+- Becker, J., Rush, N., Cunningham, T., Rein, D. y Mahamud, K. (2026, 24 de febrero). *We are changing our developer productivity experiment design*. METR. <https://metr.org/blog/2026-02-24-uplift-update/>
 - Brooks, F. P. (1987). No silver bullet: Essence and accidents of software engineering. *Computer, 20*(4), 10–19. <https://doi.org/10.1109/MC.1987.1663532>
 - Campbell, G. A. (2017). *Cognitive complexity: A new way of measuring understandability*. SonarSource. <https://www.sonarsource.com/resources/cognitive-complexity/>
 - Chacon, S. y Straub, B. (2014). *Pro Git* (2.ª ed.). Apress. <https://git-scm.com/book/es>
 - Cockburn, A. (2005). *Hexagonal architecture*. <https://alistair.cockburn.us/hexagonal-architecture/>
+- Cohn, M. (2004). *User stories applied: For agile software development*. Addison-Wesley.
 - Conventional Commits. (2019). *Conventional Commits 1.0.0*. <https://www.conventionalcommits.org/es/v1.0.0/>
 - Cormen, T. H., Leiserson, C. E., Rivest, R. L. y Stein, C. (2022). *Introduction to algorithms* (4.ª ed.). MIT Press.
 - DeMillo, R. A., Lipton, R. J. y Sayward, F. G. (1978). Hints on test data selection: Help for the practicing programmer. *Computer, 11*(4), 34–41. <https://doi.org/10.1109/C-M.1978.218136>
+- Doumont, J. (2009). *Trees, maps, and theorems: Effective communication for rational minds*. Principiae.
 - Dristi, S. B. y Dwyer, M. B. (2026). *A differential fuzzing-based evaluation of functional equivalence in LLM-generated code refactorings* (arXiv:2602.15761). arXiv. <https://arxiv.org/abs/2602.15761>
 - Durán García, M. Á. (2023). *Aprendiendo Git y GitHub: Desde cero hasta buenas prácticas y estrategias de trabajo en equipo*. Leanpub. <https://leanpub.com/aprendiendo-git>
 - Ecma International. (2026). *ECMAScript® language specification* (ECMA-262). <https://tc39.es/ecma262/>
@@ -56,6 +60,7 @@ Cada diapositiva del curso indica al pie la obra de la que proviene su contenido
 - Fowler, M. (2003). *UML distilled: A brief guide to the standard object modeling language* (3.ª ed.). Addison-Wesley.
 - Fowler, M. (2004). *Inversion of control containers and the dependency injection pattern*. martinfowler.com. <https://martinfowler.com/articles/injection.html>
 - Fowler, M. (2018). *Refactoring: Improving the design of existing code* (2.ª ed.). Addison-Wesley.
+- Fowler, M. (2024, 18 de enero). *Continuous integration*. martinfowler.com. <https://martinfowler.com/articles/continuousIntegration.html>
 - GitHub. (2026). *GitHub Copilot documentation*. <https://docs.github.com/es/copilot>
 - GitHub. (2026). *GitHub Docs*. <https://docs.github.com/es>
 - Google. (2019). *Google engineering practices documentation: Code review developer guide*. <https://google.github.io/eng-practices/review/>
@@ -79,6 +84,8 @@ Cada diapositiva del curso indica al pie la obra de la que proviene su contenido
 - Minsky, Y. (2011, 19 de abril). *Effective ML revisited*. Jane Street Tech Blog. <https://blog.janestreet.com/effective-ml-revisited/>
 - Myers, G. J., Sandler, C. y Badgett, T. (2011). *The art of software testing* (3.ª ed.). Wiley.
 - npm. (2026). *npm Docs*. <https://docs.npmjs.com/>
+- Nygard, M. (2011, 15 de noviembre). *Documenting architecture decisions*. Cognitect. <https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions>
+- Oakley, B., Felder, R. M., Brent, R. y Elhajj, I. (2004). Turning student groups into effective teams. *Journal of Student Centered Learning, 2*(1), 9–34.
 - Object Management Group. (2017). *OMG Unified Modeling Language (OMG UML), version 2.5.1*. <https://www.omg.org/spec/UML/2.5.1>
 - OpenJS Foundation. (2026). *ESLint: Rules reference*. <https://eslint.org/docs/latest/rules/>
 - OpenJS Foundation. (2026). *Express* [Documentación]. <https://expressjs.com/es/>
@@ -100,6 +107,7 @@ Cada diapositiva del curso indica al pie la obra de la que proviene su contenido
 - Universidad Veracruzana. (2023). *Programa de la experiencia educativa Principios de Construcción de Software*. Licenciatura en Ingeniería de Software, Plan 2023.
 - van Deursen, S. y Seemann, M. (2019). *Dependency injection principles, practices, and patterns*. Manning.
 - Vitest. (2026). *Vitest: Next generation testing framework* [Documentación]. <https://vitest.dev/>
+- Wake, B. (2003, 17 de agosto). *INVEST in good stories, and SMART tasks*. XP123. <https://xp123.com/invest-in-good-stories-and-smart-tasks/>
 - Washizaki, H. (Ed.). (2024). *Guide to the software engineering body of knowledge (SWEBOK Guide), version 4.0*. IEEE Computer Society. <https://www.computer.org/education/bodies-of-knowledge/software-engineering>
 - Williams, L. y Kessler, R. (2002). *Pair programming illuminated*. Addison-Wesley.
 - Winters, T., Manshreck, T. y Wright, H. (Eds.). (2020). *Software engineering at Google: Lessons learned from programming over time*. O'Reilly. <https://abseil.io/resources/swe-book>
